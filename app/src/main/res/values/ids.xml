@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Schluessel fuer View.setTag(int, Object): Zeile und Spalte eines Feldes -->
+    <item name="tag_row" type="id" />
+    <item name="tag_col" type="id" />
+</resources>

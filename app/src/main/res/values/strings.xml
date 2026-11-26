@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Sodoku</string>
+    <string name="empty_field">…</string>
+    <string name="field_dialog_title">Zeile %1$d Spalte %2$d: Wert eingeben/verändern</string>
+    <string name="clear_field">Feld leeren</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="ok">OK</string>
+    <string name="value_not_allowed">Übernahme des Werts %1$d nicht möglich – Sodoku-Regeln verletzt</string>
+    <string name="won_title">Gratulation!</string>
+    <string name="won_message">Du hast gewonnen!</string>
+    <string name="new_game">Neues Spiel</string>
+    <string name="settings">Einstellungen</string>
+    <string name="difficulty_title">Wähle die Schwierigkeit</string>
+</resources>

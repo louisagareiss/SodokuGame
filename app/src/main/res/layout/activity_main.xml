@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/board_background"
+    tools:context=".MainActivity">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:background="?attr/colorPrimary"
+        android:elevation="4dp"
+        android:minHeight="?attr/actionBarSize"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+        xmlns:app="http://schemas.android.com/apk/res-auto" />
+
+    <!-- Spielfeld unterhalb der Toolbar -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/toolbar">
+
+        <!-- Trennstriche: leere Views mit Hintergrundfarbe -->
+        <View
+            android:id="@+id/divider_vertical"
+            android:layout_width="2dp"
+            android:layout_height="match_parent"
+            android:layout_centerHorizontal="true"
+            android:background="@color/divider" />
+
+        <View
+            android:id="@+id/divider_horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:layout_centerVertical="true"
+            android:background="@color/divider" />
+
+    <TableLayout
+        android:id="@+id/block_top_left"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:stretchColumns="*"
+        android:layout_above="@id/divider_horizontal"
+        android:layout_toStartOf="@id/divider_vertical">
+        <TableRow>
+            <Button android:id="@+id/button1" style="@style/SodokuButton" />
+            <Button android:id="@+id/button2" style="@style/SodokuButton" />
+        </TableRow>
+        <TableRow>
+            <Button android:id="@+id/button3" style="@style/SodokuButton" />
+            <Button android:id="@+id/button4" style="@style/SodokuButton" />
+        </TableRow>
+    </TableLayout>
+
+    <TableLayout
+        android:id="@+id/block_top_right"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:stretchColumns="*"
+        android:layout_above="@id/divider_horizontal"
+        android:layout_toEndOf="@id/divider_vertical">
+        <TableRow>
+            <Button android:id="@+id/button5" style="@style/SodokuButton" />
+            <Button android:id="@+id/button6" style="@style/SodokuButton" />
+        </TableRow>
+        <TableRow>
+            <Button android:id="@+id/button7" style="@style/SodokuButton" />
+            <Button android:id="@+id/button8" style="@style/SodokuButton" />
+        </TableRow>
+    </TableLayout>
+
+    <TableLayout
+        android:id="@+id/block_bottom_left"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:stretchColumns="*"
+        android:layout_below="@id/divider_horizontal"
+        android:layout_toStartOf="@id/divider_vertical">
+        <TableRow>
+            <Button android:id="@+id/button9" style="@style/SodokuButton" />
+            <Button android:id="@+id/button10" style="@style/SodokuButton" />
+        </TableRow>
+        <TableRow>
+            <Button android:id="@+id/button11" style="@style/SodokuButton" />
+            <Button android:id="@+id/button12" style="@style/SodokuButton" />
+        </TableRow>
+    </TableLayout>
+
+    <TableLayout
+        android:id="@+id/block_bottom_right"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:stretchColumns="*"
+        android:layout_below="@id/divider_horizontal"
+        android:layout_toEndOf="@id/divider_vertical">
+        <TableRow>
+            <Button android:id="@+id/button13" style="@style/SodokuButton" />
+            <Button android:id="@+id/button14" style="@style/SodokuButton" />
+        </TableRow>
+        <TableRow>
+            <Button android:id="@+id/button15" style="@style/SodokuButton" />
+            <Button android:id="@+id/button16" style="@style/SodokuButton" />
+        </TableRow>
+    </TableLayout>
+
+    </RelativeLayout>
+
+</RelativeLayout>
